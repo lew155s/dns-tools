@@ -17,10 +17,19 @@ logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
 app = Flask(__name__)
-# Use environment variable for secret key in production, fallback for development
-app.secret_key = os.environ.get('SECRET_KEY', 'dns-intelligence-platform-secret-key-change-in-production')
-if app.secret_key == 'dns-intelligence-platform-secret-key-change-in-production':
-    logger.warning('Using default development SECRET_KEY; set environment variable SECRET_KEY for production security and stable sessions.')
+
+
+def _load_secret_key():
+    secret_key = os.environ.get('SECRET_KEY', '').strip()
+    if secret_key:
+        return secret_key
+    if os.environ.get('FLASK_ENV') == 'production':
+        raise RuntimeError('SECRET_KEY must be configured when FLASK_ENV=production.')
+    logger.warning('SECRET_KEY is not set; using an ephemeral development key. Sessions will not survive restarts.')
+    return secrets.token_urlsafe(32)
+
+
+app.secret_key = _load_secret_key()
 
 # Session cookie hardening defaults
 app.config['SESSION_COOKIE_HTTPONLY'] = True

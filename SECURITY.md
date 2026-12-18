@@ -21,6 +21,7 @@ DNS Tools uses a privacy-first, client-side architecture:
 - Content Security Policy (CSP) headers restrict script and resource origins
 - CSRF protection on all mutating API endpoints
 - Hardened session cookies (`HttpOnly`, `Secure`, `SameSite=Lax`)
+- Flask deployments must set `SECRET_KEY`; production startup fails when it is missing, while local development uses a temporary random key
 - Rate limiting on API routes
 - Security headers: `X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy`, `Permissions-Policy`
 - Input validation on all domain and query inputs
