@@ -30,7 +30,7 @@ DNS Tools uses a privacy-first, client-side architecture:
 If you discover a security vulnerability, please report it responsibly:
 
 1. **Do not** open a public issue
-2. Use [GitHub's private vulnerability reporting](https://github.com/lewiswigmore/dns-tools/security/advisories/new) to submit a report with:
+2. Use [GitHub's private vulnerability reporting](https://github.com/lew155s/dns-tools/security/advisories/new) to submit a report with:
    - A description of the vulnerability
    - Steps to reproduce
    - Potential impact
