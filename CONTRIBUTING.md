@@ -47,7 +47,7 @@ python -m pytest tests/ -v
 
 ## Reporting issues
 
-Use the [issue templates](https://github.com/lewiswigmore/dns-tools/issues/new/choose) for bug reports, feature requests, or questions.
+Use the [issue templates](https://github.com/lew155s/dns-tools/issues/new/choose) for bug reports, feature requests, or questions.
 
 ## Code of Conduct
 
