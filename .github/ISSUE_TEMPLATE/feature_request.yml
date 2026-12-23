@@ -3,7 +3,7 @@ description: Suggest a new feature or improvement for DNS Tools
 title: "[Feature] "
 labels: ["enhancement"]
 assignees:
-  - lewiswigmore
+  - lew155s
 body:
   - type: markdown
     attributes:

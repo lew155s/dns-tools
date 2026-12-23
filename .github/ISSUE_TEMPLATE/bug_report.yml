@@ -3,7 +3,7 @@ description: Report a bug or issue with DNS Tools
 title: "[Bug] "
 labels: ["bug"]
 assignees:
-  - lewiswigmore
+  - lew155s
 body:
   - type: markdown
     attributes:

@@ -1,9 +1,9 @@
 # DNS Tools
 
-[![Deploy to GitHub Pages](https://github.com/lewiswigmore/dns-tools/actions/workflows/deploy.yml/badge.svg)](https://github.com/lewiswigmore/dns-tools/actions/workflows/deploy.yml)
-[![CodeQL](https://github.com/lewiswigmore/dns-tools/actions/workflows/codeql.yml/badge.svg)](https://github.com/lewiswigmore/dns-tools/actions/workflows/codeql.yml)
+[![Deploy to GitHub Pages](https://github.com/lew155s/dns-tools/actions/workflows/deploy.yml/badge.svg)](https://github.com/lew155s/dns-tools/actions/workflows/deploy.yml)
+[![CodeQL](https://github.com/lew155s/dns-tools/actions/workflows/codeql.yml/badge.svg)](https://github.com/lew155s/dns-tools/actions/workflows/codeql.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Web UI](https://img.shields.io/badge/GitHub_Pages-Open_Site-blue)](https://lewiswigmore.github.io/dns-tools/)
+[![Web UI](https://img.shields.io/badge/GitHub_Pages-Open_Site-blue)](https://lew155s.github.io/dns-tools/)
 
 A privacy-focused, client-side web toolkit for DNS lookups, WHOIS/RDAP domain registration queries, email security analysis, and threat intelligence. Deployed as a static site on GitHub Pages.
 
@@ -33,7 +33,7 @@ A privacy-focused, client-side web toolkit for DNS lookups, WHOIS/RDAP domain re
 ## Quick start
 
 ```bash
-git clone https://github.com/lewiswigmore/dns-tools.git
+git clone https://github.com/lew155s/dns-tools.git
 cd dns-tools
 pip install -r requirements.txt
 npm ci
